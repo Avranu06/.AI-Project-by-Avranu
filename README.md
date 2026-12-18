@@ -59,3 +59,29 @@ Locally: `pip install -r requirements.txt`.
 
 ## Checkpoints
 Weights are about 1 GB each, above GitHub's 100 MB file limit, so they are not stored here. See `Checkpoints/README.md`.
+
+## Datasets and licences
+| Dataset | Used for |
+|---|---|
+| IndicSentiment | Sentiment labels (human-annotated product reviews) |
+| Samanantar | Intent labels (rule-labeled English side, projected to the translation) |
+| IndicCorpV2 | Unlabeled text for tokenizer analysis |
+
+All datasets are from AI4Bharat and are used for research purposes only (Samanantar is CC BY-NC 4.0).
+
+## Tokenizer fertility (Week 1)
+Subword tokens per word, lower is better.
+
+| Language | MuRIL | XLM-R |
+|---|---|---|
+| Hindi | 1.11 | 1.31 |
+| Bengali | 1.23 | 1.79 |
+| Marathi | 1.35 | 1.67 |
+| Assamese | 1.42 | 2.56 |
+
+## Known limitations
+- Sentiment data is binary (no neutral class).
+- Intent labels are rule-based (silver, not human-annotated); an audit found about 86% agreement with an independent labeling, lower for Assamese.
+- Intent classes are balanced by capping, unlike the real distribution, and intent sentences differ per language.
+- Intent text is translated news while sentiment text is product reviews (domain mismatch).
+- Sentiment test sets are small (150 reviews per language) and each checkpoint was trained with one seed.
