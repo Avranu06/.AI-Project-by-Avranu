@@ -1,0 +1,21 @@
+﻿# model weights and archives (too large for GitHub)
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.zip
+Checkpoints/*
+!Checkpoints/README.md
+
+# scratch, backups, caches
+_archive/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+kaggle.json

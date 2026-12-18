@@ -1,0 +1,9 @@
+model,lr,best_hi_val_mean_f1,source
+muril,2e-05,0.9467,week2
+muril,3e-05,0.9418131276002479,sweep
+muril,5e-05,0.9433039587207992,sweep
+muril,0.0001,0.9262168689848418,sweep
+xlmr,1e-05,0.9388785062440894,sweep
+xlmr,2e-05,0.9374,week2
+xlmr,3e-05,0.9496032564109882,sweep
+xlmr,5e-05,0.9281170988844114,sweep

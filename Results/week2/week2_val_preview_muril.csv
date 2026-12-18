@@ -1,0 +1,5 @@
+lang,sentiment_acc,sentiment_macro_f1,intent_acc,intent_macro_f1
+hi,0.9667,0.9667,0.9267,0.9266
+bn,0.9533,0.9533,0.92,0.9198
+mr,0.96,0.96,0.9244,0.9244
+as,0.92,0.9199,0.8647,0.8183
